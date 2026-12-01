@@ -1,19 +1,17 @@
 {
-  "atualizado_em": "29/11/2026 às 18:01",
+  "atualizado_em": "01/12/2026 às 00:20",
   "fontes": "CONAB (preços das culturas) · Banco Central do Brasil (câmbio) · IBGE/LSPA (safra) · Banco Mundial, Commodity Markets, CC BY 4.0 (fertilizantes)",
-  "falhas": [
-    "macro/selic"
-  ],
+  "falhas": [],
   "grupos": {
     "precos": {
       "dolar": {
         "rotulo": "Dólar",
-        "valor": "R$ 5,5430",
-        "detalhe": "PTAX venda · 27/11/2026",
+        "valor": "R$ 5,5501",
+        "detalhe": "PTAX venda · 30/11/2026",
         "fonte": "bcb",
         "classe": "cambio",
-        "variacao": "-3,51%",
-        "sentido": "baixa",
+        "variacao": "+0,13%",
+        "sentido": "alta",
         "atualizado": true
       },
       "Soja (int.)": {
@@ -100,7 +98,7 @@
         "valor": "13,75% a.a.",
         "detalhe": "Meta definida pelo Copom · série até 09/12/2026",
         "classe": "macro",
-        "atualizado": false
+        "atualizado": true
       },
       "ipca": {
         "rotulo": "IPCA 12 meses",
