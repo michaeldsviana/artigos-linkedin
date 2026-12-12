@@ -1,16 +1,16 @@
 {
-  "atualizado_em": "11/12/2026 às 03:15",
+  "atualizado_em": "12/12/2026 às 03:13",
   "fontes": "CONAB (preços das culturas) · Banco Central do Brasil (câmbio) · IBGE/LSPA (safra) · Banco Mundial, Commodity Markets, CC BY 4.0 (fertilizantes)",
   "falhas": [],
   "grupos": {
     "precos": {
       "dolar": {
         "rotulo": "Dólar",
-        "valor": "R$ 5,7344",
-        "detalhe": "PTAX venda · 10/12/2026",
+        "valor": "R$ 5,7407",
+        "detalhe": "PTAX venda · 11/12/2026",
         "fonte": "bcb",
         "classe": "cambio",
-        "variacao": "+0,86%",
+        "variacao": "+0,11%",
         "sentido": "alta",
         "atualizado": true
       },
@@ -102,8 +102,8 @@
       },
       "ipca": {
         "rotulo": "IPCA 12 meses",
-        "valor": "4,63%",
-        "detalhe": "Acumulado até outubro de 2026",
+        "valor": "4,82%",
+        "detalhe": "Acumulado até novembro de 2026",
         "classe": "macro",
         "atualizado": true
       }
