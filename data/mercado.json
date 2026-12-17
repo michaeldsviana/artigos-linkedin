@@ -1,16 +1,16 @@
 {
-  "atualizado_em": "16/12/2026 às 18:27",
+  "atualizado_em": "17/12/2026 às 15:07",
   "fontes": "CONAB (preços das culturas) · Banco Central do Brasil (câmbio) · IBGE/LSPA (safra) · Banco Mundial, Commodity Markets, CC BY 4.0 (fertilizantes)",
   "falhas": [],
   "grupos": {
     "precos": {
       "dolar": {
         "rotulo": "Dólar",
-        "valor": "R$ 5,7691",
-        "detalhe": "PTAX venda · 16/12/2026",
+        "valor": "R$ 5,7256",
+        "detalhe": "PTAX venda · 17/12/2026",
         "fonte": "bcb",
         "classe": "cambio",
-        "variacao": "-0,31%",
+        "variacao": "-0,75%",
         "sentido": "baixa",
         "atualizado": true
       },
