@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "22/12/2026 às 16:43",
+  "atualizado_em": "23/12/2026 às 16:23",
   "fontes": "CONAB (preços das culturas) · Banco Central do Brasil (câmbio) · IBGE/LSPA (safra) · Banco Mundial, Commodity Markets, CC BY 4.0 (fertilizantes)",
   "falhas": [
     "macro/ipca"
@@ -8,11 +8,11 @@
     "precos": {
       "dolar": {
         "rotulo": "Dólar",
-        "valor": "R$ 5,6635",
-        "detalhe": "PTAX venda · 22/12/2026",
+        "valor": "R$ 5,6568",
+        "detalhe": "PTAX venda · 23/12/2026",
         "fonte": "bcb",
         "classe": "cambio",
-        "variacao": "-0,22%",
+        "variacao": "-0,12%",
         "sentido": "baixa",
         "atualizado": true
       },
